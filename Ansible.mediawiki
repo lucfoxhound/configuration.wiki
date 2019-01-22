@@ -1,3 +1,6 @@
 == useful links ==
-
-[https://github.com/geerlingguy geerlingguy] - 
+=== Official ===
+[https://docs.ansible.com/ Ansible docs]
+=== GitHub ===
+[https://github.com/geerlingguy geerlingguy Jeff Geerling] - 
+[https://github.com/robertdebock Robert de Bock]
