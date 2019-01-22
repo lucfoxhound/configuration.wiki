@@ -2,5 +2,5 @@
 === Official ===
 * [https://docs.ansible.com/ Ansible docs]
 === GitHub ===
-* [https://github.com/geerlingguy Jeff Geerling] - 
+* [https://github.com/geerlingguy Jeff Geerling]
 * [https://github.com/robertdebock Robert de Bock]
