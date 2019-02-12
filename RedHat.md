@@ -1,0 +1,3 @@
+# Links
+logrotate
+https://www.tecmint.com/manage-linux-system-logs-using-rsyslogd-and-logrotate/
