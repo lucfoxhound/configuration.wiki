@@ -6,5 +6,5 @@ Tower
 
 Fedora
 
-Linux
+[[ RedHat | RedHat, CentOS, Fedora]]
 
